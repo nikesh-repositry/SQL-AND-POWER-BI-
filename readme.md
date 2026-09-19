@@ -1,5 +1,4 @@
 # SQL-MASTERY/
-
 │
 ├── 01-Introduction-to-SQL/
 │   ├── README.md
@@ -221,4 +220,5 @@
 │   ├── transactions.sql
 │   ├── isolation-levels.sql
 │   ├── practice-questions.sql
-│   ├── interview-questions
+│   ├── interview-questions.md
+│   ├── tips-and-notes
