@@ -6,7 +6,7 @@ A structured roadmap to mastering SQL — from basics to advanced problem-solvin
 
 ## 📂 Folder Structure
 
-
+```
 # SQL-MASTERY/
 │
 ├── 01-Introduction-to-SQL/
@@ -231,3 +231,5 @@ A structured roadmap to mastering SQL — from basics to advanced problem-solvin
 │   ├── practice-questions.sql
 │   ├── interview-questions.md
 │   ├── tips-and-notes
+
+```
