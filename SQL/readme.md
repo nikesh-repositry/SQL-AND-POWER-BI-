@@ -1,3 +1,12 @@
+# 📘 SQL-MASTERY
+
+A structured roadmap to mastering SQL — from basics to advanced problem-solving and real-world projects.
+
+---
+
+## 📂 Folder Structure
+
+
 # SQL-MASTERY/
 │
 ├── 01-Introduction-to-SQL/
