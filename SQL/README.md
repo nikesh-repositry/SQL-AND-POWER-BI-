@@ -1,4 +1,5 @@
-SQL-MASTERY/
+# SQL-MASTERY/
+
 │
 ├── 01-Introduction-to-SQL/
 │   ├── README.md
@@ -220,81 +221,4 @@ SQL-MASTERY/
 │   ├── transactions.sql
 │   ├── isolation-levels.sql
 │   ├── practice-questions.sql
-│   ├── interview-questions.md
-│   ├── tips-and-notes.md
-│   └── common-mistakes.md
-│
-├── 26-Database-Design-and-Entity-Relationship-Model/
-│   ├── README.md
-│   ├── examples.md
-│   ├── entity-relationship-diagrams/
-│   ├── practice-questions.md
-│   ├── interview-questions.md
-│   ├── tips-and-notes.md
-│   └── common-mistakes.md
-│
-├── 27-Database-Normalization/
-│   ├── README.md
-│   ├── first-normal-form.md
-│   ├── second-normal-form.md
-│   ├── third-normal-form.md
-│   ├── boyce-codd-normal-form.md
-│   ├── practice-questions.md
-│   ├── interview-questions.md
-│   ├── tips-and-notes.md
-│   └── common-mistakes.md
-│
-├── 28-Stored-Procedures-and-User-Defined-Functions/
-│   ├── README.md
-│   ├── examples.sql
-│   ├── practice-questions.sql
-│   ├── interview-questions.md
-│   ├── tips-and-notes.md
-│   └── common-mistakes.md
-│
-├── 29-Triggers-and-Cursors/
-│   ├── README.md
-│   ├── triggers.sql
-│   ├── cursors.sql
-│   ├── practice-questions.sql
-│   ├── interview-questions.md
-│   ├── tips-and-notes.md
-│   └── common-mistakes.md
-│
-├── 30-SQL-Security/
-│   ├── README.md
-│   ├── sql-injection.md
-│   ├── prepared-statements.md
-│   ├── users-roles-and-permissions.sql
-│   ├── practice-questions.md
-│   ├── interview-questions.md
-│   ├── tips-and-notes.md
-│   └── common-mistakes.md
-│
-├── 31-SQL-Problem-Solving-Patterns/
-│   ├── README.md
-│   ├── second-highest-salary.sql
-│   ├── nth-highest-salary.sql
-│   ├── duplicate-records.sql
-│   ├── top-n-per-group.sql
-│   ├── running-total.sql
-│   ├── consecutive-records.sql
-│   ├── gaps-and-islands.sql
-│   ├── customers-without-orders.sql
-│   ├── employees-without-managers.sql
-│   └── date-based-problems.sql
-│
-├── 32-SQL-Interview-Questions/
-│   ├── README.md
-│   ├── easy/
-│   ├── medium/
-│   ├── hard/
-│   └── frequently-asked-interview-questions.md
-│
-├── 33-Real-World-SQL-Projects/
-│   ├── 01-Employee-Management-System/
-│   ├── 02-E-Commerce-Database/
-│   ├── 03-Library-Management-System/
-│   └── 04-Banking-Database/
-│
-└── README.md
+│   ├── interview-questions
